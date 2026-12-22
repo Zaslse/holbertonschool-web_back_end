@@ -1,0 +1,2 @@
+// Select my_db or create it on the first write.
+use my_db

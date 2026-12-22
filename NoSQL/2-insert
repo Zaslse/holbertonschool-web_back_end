@@ -1,0 +1,2 @@
+// Add a school document.
+db.school.insert({name: "Holberton school"})

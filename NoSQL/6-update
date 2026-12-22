@@ -1,0 +1,2 @@
+// Set the address of every matching school.
+db.school.updateMany({name: "Holberton school"}, {$set: {address: "972 Mission street"}})
